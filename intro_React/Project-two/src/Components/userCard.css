@@ -1,0 +1,29 @@
+.user-container{
+    background-color: rgb(235, 184, 84);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin: 1rem;
+}
+
+#user-img{
+    height: 120px;
+    width: 70%;
+    border-radius: 50%;
+}
+
+#name{
+    padding-bottom: 10px;
+    font-weight: 900;
+    font-size: 1.2rem;
+}
+
+#user-des{
+    padding-top: 10px;
+    font-weight: 800;
+    font-size: 1.1rem;
+}
+

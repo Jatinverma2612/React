@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#container{
+    height: 300px;
+    width: 300px;
+    flex-direction: column;
+    border: 1px solid black;
+    background-color: beige;
+    display: flex;
+    margin: 20px;
+    justify-content: center;
+    align-items: center;
+}
